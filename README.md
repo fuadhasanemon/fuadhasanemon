@@ -57,7 +57,7 @@ I'm a full-stack engineer who turns ideas into working products, from the first 
 
 | Project | What it is | Highlights |
 |---|---|---|
-| **[SolChat](https://sol-chat.app/))** | Multi-tenant SaaS chatbot platform | One platform, many businesses, each with its own AI chatbot |
+| **[SolChat](https://sol-chat.app/)** | Multi-tenant SaaS chatbot platform | One platform, many businesses, each with its own AI chatbot |
 | **[Property Management System](https://jcxbd.com/)** | Web app for managing properties | Listings, tenants and day-to-day operations in one dashboard |
 | **[Original Kebab](https://originalkebab.jp)** 🇯🇵 | Restaurant website, Japan | Bilingual (JP/EN), menu carousel, reviews, mobile-first |
 | **[Kash Phool](https://kashphool.com/)** 🇧🇩 | Beauty & gifting e-commerce store | Product variants, wishlist, Cash on Delivery, premium UI |
